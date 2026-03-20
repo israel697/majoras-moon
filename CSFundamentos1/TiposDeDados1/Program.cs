@@ -14,6 +14,7 @@ ushort valor5 = 32768;
  const  int valor7 = 32770;
 
  int var1 = 8; int var2 = 9; int var3 = 10;
+ int var4 = 11;
 
 Console.WriteLine(valor);
 Console.WriteLine(valor2);
@@ -25,5 +26,6 @@ Console.WriteLine(valor7);
 Console.WriteLine(var1);
 Console.WriteLine(var2);
 Console.WriteLine(var3);
+Console.WriteLine(var4);
 
 Console.ReadLine();
