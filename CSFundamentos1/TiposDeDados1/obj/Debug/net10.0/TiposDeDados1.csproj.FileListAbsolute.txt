@@ -1,0 +1,14 @@
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/bin/Debug/net10.0/TiposDeDados1
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/bin/Debug/net10.0/TiposDeDados1.deps.json
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/bin/Debug/net10.0/TiposDeDados1.runtimeconfig.json
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/bin/Debug/net10.0/TiposDeDados1.dll
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/bin/Debug/net10.0/TiposDeDados1.pdb
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.GeneratedMSBuildEditorConfig.editorconfig
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.AssemblyInfoInputs.cache
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.AssemblyInfo.cs
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.csproj.CoreCompileInputs.cache
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.dll
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/refint/TiposDeDados1.dll
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.pdb
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/TiposDeDados1.genruntimeconfig.cache
+/home/israel/Documents/csharp brinks/CSFundamentos1/TiposDeDados1/obj/Debug/net10.0/ref/TiposDeDados1.dll
